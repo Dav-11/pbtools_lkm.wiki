@@ -1,8 +1,8 @@
 The project is composed by two main pieces:
-- Folder init
+- Folder Initializer
 - Code Generator
 
-# Folder init
+# Folder Initializer
 Creates new folder from template
 
 ## build executable
