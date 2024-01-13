@@ -10,12 +10,10 @@ Creates new folder from template
 make
 ```
 
-## initialize new folder
+## Usage
 ```shell
 ./pbtools_lkm init new_folder_name
 ```
-
-
 
 # Code Generator
 Generates `.c` and `.h` file from `.proto` specification
