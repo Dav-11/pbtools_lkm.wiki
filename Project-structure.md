@@ -5,6 +5,9 @@ The project is composed by two main pieces:
 # Folder Initializer
 Creates new folder from template
 
+## requirements
+- golang >= 1.21.6 (to build from source)
+
 ## build executable
 ```shell
 make
@@ -20,6 +23,7 @@ Generates `.c` and `.h` file from `.proto` specification
 
 ## Requirements
 - python3
+- python3-venv
 - pip3
 
 ## Setup environment
